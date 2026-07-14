@@ -1,0 +1,400 @@
+.onboarding {
+    background: #f8fafc;
+    min-height: 100vh;
+}
+
+.onboarding__section {
+    padding: 80px 20px;
+}
+
+.onboarding__container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.onboarding__card {
+    background: #ffffff;
+    border-radius: 24px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, .08);
+    overflow: hidden;
+}
+
+.onboarding__card-body {
+    padding: 60px;
+}
+
+
+/* Header */
+
+.onboarding__header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.onboarding__title {
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #111827;
+    margin: 0 0 15px;
+}
+
+.onboarding__description {
+    color: #6b7280;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+
+/* Progress */
+
+.onboarding__progress {
+    height: 10px;
+    background: #e5e7eb;
+    border-radius: 999px;
+    overflow: hidden;
+    margin-bottom: 40px;
+}
+
+.onboarding__progress-bar {
+    width: 0;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        #2563eb,
+        #4f46e5
+    );
+    border-radius: inherit;
+    transition: width .35s ease;
+}
+
+
+/* Steps */
+
+.onboarding__step {
+    display: none;
+}
+
+.onboarding__step--active {
+    display: block;
+}
+
+
+.onboarding__step-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 25px;
+}
+
+
+.onboarding__subtitle {
+    font-size: 20px;
+    font-weight: 600;
+    color: #111827;
+    margin: 35px 0 20px;
+}
+
+
+/* Benefits */
+
+.onboarding__benefits {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 30px;
+}
+
+
+.onboarding__benefits li {
+    padding: 20px;
+    background: #f8fafc;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+
+.onboarding__benefits strong {
+    font-size: 16px;
+    color: #111827;
+}
+
+
+.onboarding__benefits span {
+    font-size: 14px;
+    color: #6b7280;
+    line-height: 1.5;
+}
+
+
+/* Note */
+
+.onboarding__note {
+    background: #eff6ff;
+    color: #1e40af;
+    padding: 18px 20px;
+    border-radius: 16px;
+    margin-bottom: 35px;
+    font-size: 14px;
+}
+
+
+/* Form */
+
+.onboarding__field {
+    margin-bottom: 25px;
+}
+
+
+.onboarding__label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #111827;
+}
+
+
+.onboarding__input,
+.onboarding__select {
+    width: 100%;
+    padding: 15px 18px;
+    border: 1px solid #d1d5db;
+    border-radius: 14px;
+    box-sizing: border-box;
+    font-size: 16px;
+    background: #ffffff;
+    color: #111827;
+    transition:
+        border-color .2s ease,
+        box-shadow .2s ease;
+}
+
+
+.onboarding__input:focus,
+.onboarding__select:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow:
+        0 0 0 4px rgba(37, 99, 235, .15);
+}
+
+
+/* Actions */
+
+.onboarding__actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+
+/* Buttons */
+
+.onboarding__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 14px 32px;
+
+    border: none;
+    border-radius: 999px;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background .25s ease,
+        transform .25s ease,
+        box-shadow .25s ease;
+}
+
+
+.onboarding__button:hover {
+    transform: translateY(-2px);
+}
+
+
+.onboarding__button--primary {
+    background: #2563eb;
+    color: #ffffff;
+    box-shadow:
+        0 8px 20px rgba(37, 99, 235, .25);
+}
+
+
+.onboarding__button--primary:hover {
+    background: #1d4ed8;
+}
+
+
+.onboarding__button--secondary {
+    background: #ffffff;
+    border: 1px solid #d1d5db;
+    color: #374151;
+}
+
+
+.onboarding__button--secondary:hover {
+    background: #f9fafb;
+}
+
+
+.onboarding__button--success {
+    background: #16a34a;
+    color: #ffffff;
+    box-shadow:
+        0 8px 20px rgba(22, 163, 74, .25);
+}
+
+
+.onboarding__button--success:hover {
+    background: #15803d;
+}
+
+
+/* Message */
+
+.onboarding__message {
+    display: none;
+    margin-top: 20px;
+    padding: 16px;
+    border-radius: 12px;
+    font-size: 14px;
+}
+
+
+.onboarding__message--error {
+    display: block;
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+
+.onboarding__message--success {
+    display: block;
+    background: #dcfce7;
+    color: #166534;
+}
+
+
+/* Success Step */
+
+.onboarding__success {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+
+.onboarding__success-icon {
+    width: 80px;
+    height: 80px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 25px;
+
+    border-radius: 50%;
+
+    background: #dcfce7;
+    color: #16a34a;
+
+    font-size: 42px;
+    font-weight: 700;
+}
+
+
+.onboarding__success-title {
+    font-size: 34px;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 20px;
+}
+
+
+.onboarding__success-description {
+    max-width: 600px;
+    margin: 0 auto 35px;
+
+    color: #6b7280;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+
+.onboarding__summary {
+    max-width: 500px;
+
+    margin: 0 auto;
+
+    padding: 25px;
+
+    text-align: left;
+
+    background: #f8fafc;
+
+    border: 1px solid #e5e7eb;
+
+    border-radius: 20px;
+}
+
+
+.onboarding__summary h3 {
+    font-size: 20px;
+    color: #111827;
+    margin-bottom: 15px;
+}
+
+
+.onboarding__summary ul {
+    margin: 0;
+    padding-left: 20px;
+    color: #4b5563;
+}
+
+
+.onboarding__summary li {
+    margin-bottom: 10px;
+}
+
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .onboarding__section {
+        padding: 40px 15px;
+    }
+
+
+    .onboarding__card-body {
+        padding: 30px 20px;
+    }
+
+
+    .onboarding__title {
+        font-size: 32px;
+    }
+
+
+    .onboarding__actions {
+        flex-direction: column;
+    }
+
+
+    .onboarding__button {
+        width: 100%;
+    }
+
+}
