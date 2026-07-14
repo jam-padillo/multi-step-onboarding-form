@@ -105,7 +105,7 @@ theme/
 
 ## Architecture
 
-
+```text
 page-onboarding.php
     |
     |
@@ -116,8 +116,7 @@ WordPress REST Endpoint
     |
     |
 CRM Webhook/HubSpot Webhook
-
-
+```
 
 ## Security
 
